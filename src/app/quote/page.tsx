@@ -10,7 +10,7 @@ import { US_STATES, QUOTE_SERVICE_TYPES, YEARS_OPTIONS } from "@/lib/content";
 import { CheckCircle2, ShieldCheck, ArrowRight, Phone, Clock, Zap, MapPin } from "lucide-react";
 
 const WEBHOOK_URL =
-  "https://josh.jam-bot.com/social-api/api/leads/webhook/netlify?tenant=josh&site=framingcontractorinsurance.com";
+  "https://josh.jam-bot.com/social-api/api/leads/webhook/netlify?tenant=josh&site=contractorinsuranceschool.com";
 
 const trustItems = [
   { icon: ShieldCheck, title: "Built for framers", desc: "Policies written for framing & rough-carpentry crews — not generic handyman coverage." },
@@ -51,7 +51,7 @@ export default function QuotePage() {
       await fetch(WEBHOOK_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ form_name: "quote", source: "framingcontractorinsurance.com", ...formData }),
+        body: JSON.stringify({ form_name: "quote", source: "contractorinsuranceschool.com", ...formData }),
       });
       setSubmitted(true);
     } catch {
