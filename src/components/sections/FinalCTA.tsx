@@ -26,7 +26,7 @@ export function FinalCTA() {
             15-minute quotes · 2-hour claims response
           </span>
           <h2 className="mt-6 font-heading font-extrabold text-cream text-3xl md:text-5xl leading-[1.1]">
-            Protect Your Framing Operation{" "}
+            Protect Your Contracting Operation{" "}
             <span className="text-gold-light">with coverage built for the trade.</span>
           </h2>
           <p className="mt-5 text-cream/90 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">

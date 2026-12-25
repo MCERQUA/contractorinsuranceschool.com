@@ -14,10 +14,10 @@ export function Footer() {
         <div className="container-wide py-10 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <p className="font-heading font-bold text-2xl text-cream">
-              Ready to protect your framing operation?
+              Ready to protect your contracting operation?
             </p>
             <p className="text-cream/70 mt-1">
-              15-minute quotes. 2-hour claims response. Insurance for framing and rough-carpentry contractors nationwide.
+              15-minute quotes. Same-day claims reporting assistance. Insurance education and coverage for contractors nationwide.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3">
@@ -41,15 +41,15 @@ export function Footer() {
             </span>
             <span className="flex flex-col leading-none">
               <span className="font-heading font-extrabold text-cream text-lg">
-                Framing
+                Contractor Insurance
               </span>
               <span className="font-heading font-semibold text-gold text-[0.65rem] uppercase tracking-[0.18em]">
-                Contractor Insurance
+                School
               </span>
             </span>
           </div>
           <p className="text-cream/70 text-sm leading-relaxed max-w-sm">
-            Specialized insurance for wood framing and rough-carpentry contractors — general liability, workers&rsquo; comp, builder&rsquo;s risk, tools &amp; equipment floaters, and commercial auto. A division of Contractors Choice Agency — founded 2005, licensed all 50 states.
+            Contractor insurance, taught in plain English and quoted by specialists — general liability, workers&rsquo; comp, commercial auto, umbrella, surety bonds, and tools &amp; equipment coverage. A division of Contractors Choice Agency — founded 2005, licensed all 50 states.
           </p>
           <div className="mt-5 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10">
             <ShieldCheck className="h-4 w-4 text-sage-light" />

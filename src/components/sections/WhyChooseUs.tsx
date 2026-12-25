@@ -13,15 +13,15 @@ export function WhyChooseUs() {
           <FadeIn className="lg:col-span-5 lg:sticky lg:top-28">
             <span className="eyebrow">
               <span className="h-px w-8 bg-clay" />
-              Why framers switch to us
+              Why contractors switch to us
             </span>
             <h2 className="mt-3 h-section">
               The coverage gaps that{" "}
-              <span className="text-clay">cost framing contractors</span> the most.
+              <span className="text-clay">cost contractors</span> the most.
             </h2>
             <p className="mt-4 lead">
-              Most agents hand a framer a generic contractor policy and call it done. Then a fall
-              claim hits and the height exclusion kicks in — or the lumber walks off the site and
+              Most agents hand a contractor a generic policy and call it done. Then an injury
+              claim hits and an exclusion kicks in — or the tools walk off the site and
               there&rsquo;s no coverage at all. We underwrite the parts of your operation everyone
               else leaves out.
             </p>
@@ -37,8 +37,8 @@ export function WhyChooseUs() {
                   </p>
                   <p className="text-sm text-mocha mt-1 leading-relaxed">
                     Contractors Choice Agency was founded in 2005 by people from the trades. We&rsquo;ve
-                    walked framing jobsites, read the height exclusions, and know what a stolen nailer
-                    or a fall claim really costs a crew.
+                    walked the jobsites, read the exclusions, and know what a stolen tool
+                    or an injury claim really costs a crew.
                   </p>
                 </div>
               </div>

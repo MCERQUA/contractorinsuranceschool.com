@@ -36,17 +36,17 @@ export function Navbar() {
     >
       <nav className="container-wide flex items-center justify-between h-18 py-3">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2.5 group" aria-label="Framing Contractor Insurance home">
+        <Link href="/" className="flex items-center gap-2.5 group" aria-label="Contractor Insurance School home">
           <span className="relative inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-clay-gradient shadow-warm">
             <Hammer className="h-5 w-5 text-white" strokeWidth={2.4} />
             <span className="absolute -bottom-1 -right-1 h-3 w-3 rounded-full bg-gold border-2 border-cream" />
           </span>
           <span className="flex flex-col leading-none">
             <span className="font-heading font-extrabold text-espresso text-[1.05rem] tracking-tight">
-              Framing
+              Contractor Insurance
             </span>
             <span className="font-heading font-semibold text-clay text-[0.65rem] uppercase tracking-[0.18em]">
-              Contractor Insurance
+              School
             </span>
           </span>
         </Link>
